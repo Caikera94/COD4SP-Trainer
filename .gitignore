@@ -1,0 +1,3 @@
+# O executavel compilado vai nas Releases do GitHub, nao no codigo-fonte
+*.exe
+*.pdb
