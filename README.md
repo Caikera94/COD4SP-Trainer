@@ -50,6 +50,10 @@ build.cmd
 Isso gera o `COD4SP_Trainer.exe` (32 bits) com o ícone `mw.ico`, usando
 `C:\Windows\Microsoft.NET\Framework\v4.0.30319\csc.exe`.
 
+## Licença
+
+Código distribuído sob a licença [MIT](LICENSE).
+
 ## Aviso
 
 Projeto não oficial, sem relação com a Activision ou a Infinity Ward. *Call of Duty* é marca registrada
